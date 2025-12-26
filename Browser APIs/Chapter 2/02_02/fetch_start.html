@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Fetch API Example</title>
+        <style type="text/css">
+        </style>
+        <link rel="stylesheet" href="../../style.css" />
+    </head>
+    <body>
+        <h1>Using the Fetch API</h1>
+        <div id="content">
+            <p>The fetch API makes AJAX-style data requests easier to handle.</p>
+            <p>Open the developer tools console to see the responses from the server.</p>
+        </div>
+
+        <script>
+            window.addEventListener("load", function () {
+                // TODO: Perform a regular GET operation
+fetch("https://jsonplaceholder.typicode.com/posts/1")
+.then(response=> response.json()).then(data=>console.log(data)).catch(error=>console.error(error))
+                // TODO: perform a POST function with data in the body
+
+            });
+        </script>
+    </body>
+</html>
